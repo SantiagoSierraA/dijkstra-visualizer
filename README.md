@@ -34,8 +34,8 @@ programa pinta cada celda que revisa y, al terminar, marca la ruta encontrada.
 ## Instalación y ejecución
 
 ```bash
-git clone https://github.com/SantiagoSierraA/Dijkstra-visualizer.git
-cd Dijkstra-visualizer
+git clone https://github.com/SantiagoSierraA/dijkstra-visualizer.git
+cd dijkstra-visualizer
 javac -d out src/*.java
 java -cp out Main
 ```
@@ -61,7 +61,7 @@ También se puede abrir la carpeta en IntelliJ IDEA y ejecutar `Main`.
 ## Estructura del proyecto
 
 ```text
-Dijkstra-visualizer/
+dijkstra-visualizer/
 ├── src/
 │   ├── Main.java                 # Punto de entrada
 │   └── DijkstraVisualizer.java   # Ventana, grilla, algoritmo y animación
